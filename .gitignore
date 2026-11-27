@@ -1,0 +1,36 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-dev.properties
+
+# Gradle
+.gradle/
+build/
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Java
+*.class
+hs_err_pid*
+
+# Credentials
+*.json
+*.pem
+*.p12
+*.jks
+*.keystore
+

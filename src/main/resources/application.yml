@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: geoquest-backend
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/geoquest
+    username: geoquest
+    password: geoquest_dev_password
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+  endpoint:
+    health:
+      show-details: always
