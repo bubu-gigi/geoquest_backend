@@ -8,10 +8,6 @@ import java.util.List;
 public interface MissionRepository
         extends JpaRepository<MissionEntity, Long> {
 
-    // =========================
-    // USER MISSIONS
-    // =========================
-
     List<MissionEntity> findByUserId(Long userId);
 
     List<MissionEntity> findByUserIdAndStatus(
@@ -53,10 +49,6 @@ public interface MissionRepository
             String difficulty,
             String type
     );
-
-    // =========================
-    // LIMIT 20
-    // =========================
 
     long countByUserIdAndStatusNot(
             Long userId,

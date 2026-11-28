@@ -18,17 +18,9 @@ public class MissionEntity {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    // =========================
-    // OWNER
-    // =========================
-
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "user_id", nullable = false)
     private UserEntity user;
-
-    // =========================
-    // MISSION
-    // =========================
 
     @Column(nullable = false, length = 100)
     private String title;
@@ -45,10 +37,6 @@ public class MissionEntity {
     @Column(nullable = false)
     private Integer reward;
 
-    // =========================
-    // TARGET
-    // =========================
-
     @Column(name = "target_latitude")
     private Double targetLatitude;
 
@@ -61,16 +49,8 @@ public class MissionEntity {
     @Column(name = "target_value")
     private Integer targetValue;
 
-    // =========================
-    // EXECUTION
-    // =========================
-
     @Column(nullable = false, length = 20)
     private String status;
-
-    // =========================
-    // AI VERIFICATION
-    // =========================
 
     @Column(name = "ai_verified")
     private Boolean aiVerified;
@@ -80,10 +60,6 @@ public class MissionEntity {
 
     @Column(name = "ai_explanation", columnDefinition = "TEXT")
     private String aiExplanation;
-
-    // =========================
-    // TIMESTAMPS
-    // =========================
 
     @Column(name = "started_at")
     private OffsetDateTime startedAt;
